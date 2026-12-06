@@ -10,7 +10,8 @@
     "risco": "alto",
     "tipoSoro": "Botrópico",
     "tipoMordida": "Solenóglifa",
-    "tipoAcidente": "Botrópico"
+    "tipoAcidente": "Botrópico",
+    "credidos": "Foto: Thomaz de Carvalho Callado (via iNaturalist / Wikimedia Commons), licença CC BY 4.0."
   },
   {
     "id": "crotalus-durissus",
@@ -23,7 +24,8 @@
     "risco": "alto",
     "tipoSoro": "Crotálico",
     "tipoMordida": "Solenóglifa",
-    "tipoAcidente": "Crotálico"
+    "tipoAcidente": "Crotálico",
+    "credidos": "Foto: Casteliane (via Wikimedia Commons), licença CC BY-SA 3.0."
   },
   {
     "id": "lachesis-muta",
@@ -36,7 +38,8 @@
     "risco": "alto",
     "tipoSoro": "Laquético",
     "tipoMordida": "Solenóglifa",
-    "tipoAcidente": "Laquético"
+    "tipoAcidente": "Laquético",
+    "credidos": "Foto: Salomão Janderson Ferreira Bispo (via iNaturalist / Wikimedia Commons), licença CC BY 4.0."
   },
   {
     "id": "micrurus-ibiboboca",
@@ -49,7 +52,8 @@
     "risco": "alto",
     "tipoSoro": "Elapídico",
     "tipoMordida": "Proteróglifa",
-    "tipoAcidente": "Elapídico"
+    "tipoAcidente": "Elapídico",
+    "credidos": "Foto: Ricardo Marques (via Flickr / Wikimedia Commons), licença CC BY 2.0."
   },
   {
     "id": "philodryas-nattereri",
@@ -62,7 +66,8 @@
     "risco": "baixo",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Sem importância médica"
+    "tipoAcidente": "Sem importância médica",
+    "credidos": "Foto: J. P. Miranda / Miranda, J., Lopes Costa, J. C., & Duarte da Rocha, C. F. (2012), via ZooKeys / Wikimedia Commons, licença CC BY 3.0."
   },
   {
     "id": "thamnodynastes-phoenix",
@@ -75,7 +80,8 @@
     "risco": "baixo",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Sem importância médica"
+    "tipoAcidente": "Sem importância médica",
+    "credidos": "Foto: Marcello Mastroianni Albuquerque Araújo (via iNaturalist / Wikimedia Commons), licença CC BY 4.0."
   },
   {
     "id": "thamnodynastes-sertanejo",
@@ -88,7 +94,8 @@
     "risco": "baixo",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Sem importância médica"
+    "tipoAcidente": "Sem importância médica",
+    "credidos": "Foto: Frederico Acaz Sonntag (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "amerotyphlops-arenensis",
@@ -101,7 +108,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: mlagares (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "apostolepis-cearensis",
@@ -114,7 +122,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Frederico Acaz Sonntag (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "atractus-ronnie",
@@ -127,7 +136,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: John A. Andrade (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "boa-constrictor",
@@ -140,7 +150,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Nicolas Hamel (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "boiruna-sertaneja",
@@ -153,7 +164,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Thiago Alves (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "drymarchon-corais",
@@ -166,7 +178,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: John Sullivan (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "epictia-borapeliotes",
@@ -179,7 +192,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Thiago Alves (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "epicrates-assisi",
@@ -192,7 +206,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Rafael Duarte (via iNaturalist), domínio público (CC0 1.0)."
   },
   {
     "id": "erythrolamprus-mossoroensis",
@@ -205,7 +220,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Herpetonautas (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "erythrolamprus-viridis",
@@ -218,7 +234,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Thiago Alves (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "oxybelis-aeneus",
@@ -231,7 +248,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Inacio Oliveira (via iNaturalist), licença CC BY 4.0."
   },
   {
     "id": "oxyrhopus-trigeminus",
@@ -244,7 +262,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Lucas Fialho (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "pseudoboa-nigra",
@@ -257,7 +276,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Opistóglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: Diego Santana (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "spilotes-pullatus",
@@ -270,7 +290,8 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: a f r (via iNaturalist), licença CC BY-NC 4.0."
   },
   {
     "id": "xenodon-merremii",
@@ -283,6 +304,7 @@
     "risco": "nao_peconhenta",
     "tipoSoro": null,
     "tipoMordida": "Áglifa",
-    "tipoAcidente": "Nenhum"
+    "tipoAcidente": "Nenhum",
+    "credidos": "Foto: a f r (via iNaturalist), licença CC BY-NC 4.0."
   }
 ]
