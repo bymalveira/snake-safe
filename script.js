@@ -18,7 +18,7 @@ const FILTERS = [
   { id: "endemica", label: "Endêmicas", test: (s) => s.endemica === true },
 ];
 
-const state = { snakes: [], hospitals: [], query: "", filter: "todas", user: null, soro: null, showAll: false };
+const state = { snakes: [], hospitals: [], query: "", filter: "todas", user: null, soro: null, showAll: false, mobilePage: 0, itemsPerPage: 6 };
 const $ = (sel) => document.querySelector(sel);
 const els = {
   grid: $("#grid"), search: $("#search"), filters: $("#filters"), count: $("#count"),
@@ -64,10 +64,12 @@ function searchSnakes() {
   return state.snakes.filter((s) => filter.test(s) && (!q || norm(`${s.nome} ${s.nomeCientifico} ${s.familia}`).includes(q)));
 }
 
-function imageTag(snake, cls) {
+function imageTag(snake, cls, withCredit = false) {
   const alt = `Foto de ${snake.nome} (${snake.nomeCientifico})`;
   if (!has(snake.foto)) return `<div class="ph" role="img" aria-label="Sem foto de ${esc(snake.nome)}">🐍</div>`;
-  return `<img class="${cls}" src="${IMAGES_DIR}${encodeURIComponent(snake.foto)}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+  const img = `<img class="${cls}" src="${IMAGES_DIR}${encodeURIComponent(snake.foto)}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+  if (!withCredit || !has(snake.credidos)) return img;
+  return `<figure class="img-fig">${img}<figcaption class="img-credit">${esc(snake.credidos)}</figcaption></figure>`;
 }
 
 function badges(s) {
@@ -82,14 +84,20 @@ function renderFilters() {
 
 function renderSnakes() {
   const list = searchSnakes();
+  state.mobilePage = 0; // reset paginação ao filtrar/buscar
   els.count.textContent = `${list.length} ${list.length === 1 ? "cobra encontrada" : "cobras encontradas"}`;
   if (!list.length) {
     els.grid.innerHTML = '<div class="status">Nenhuma cobra encontrada. Tente outro nome ou limpe os filtros.</div>';
     return;
   }
-  els.grid.innerHTML = list.map((s, i) => `
+
+  const isMobile = window.innerWidth < 768;
+  const itemsToShow = isMobile ? list.slice(state.mobilePage * state.itemsPerPage, (state.mobilePage + 1) * state.itemsPerPage) : list;
+  const totalPages = isMobile ? Math.ceil(list.length / state.itemsPerPage) : 1;
+
+  els.grid.innerHTML = itemsToShow.map((s, i) => `
     <article class="card" style="animation-delay:${Math.min(i, 8) * 30}ms">
-      ${imageTag(s, "card-img")}
+      ${imageTag(s, "card-img", true)}
       <div class="card-body">
         <h3>${esc(s.nome)}</h3>
         <p class="sci">${esc(s.nomeCientifico)}</p>
@@ -98,6 +106,17 @@ function renderSnakes() {
         <button class="btn btn-green" type="button" data-details="${esc(s.id)}" aria-label="Ver detalhes de ${esc(s.nome)}">Ver detalhes</button>
       </div>
     </article>`).join("");
+
+  // Paginação mobile
+  if (isMobile && totalPages > 1) {
+    const paginationHtml = `
+      <div class="pagination md:hidden">
+        <button type="button" class="btn btn-ghost btn-small" data-prev-page ${state.mobilePage === 0 ? "disabled" : ""}>← Anterior</button>
+        <span class="pagination-info">${state.mobilePage + 1} de ${totalPages}</span>
+        <button type="button" class="btn btn-ghost btn-small" data-next-page ${state.mobilePage >= totalPages - 1 ? "disabled" : ""}>Próximo →</button>
+      </div>`;
+    els.grid.innerHTML += paginationHtml;
+  }
 }
 
 function renderSnakeDetails(id) {
@@ -239,6 +258,8 @@ document.addEventListener("click", (e) => {
   else if ("close" in t.dataset) els.dialog.close();
   else if ("clearSoro" in t.dataset) { state.soro = null; renderHospitals(); }
   else if ("showAll" in t.dataset) { state.showAll = true; renderHospitals(); }
+  else if ("prevPage" in t.dataset) { state.mobilePage = Math.max(0, state.mobilePage - 1); renderSnakes(); }
+  else if ("nextPage" in t.dataset) { state.mobilePage++; renderSnakes(); }
   else if (t === els.dialog) els.dialog.close(); // clique no fundo
 });
 

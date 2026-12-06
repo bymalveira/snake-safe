@@ -59,6 +59,8 @@ a { color: var(--blue-d); }
 .card:hover { transform: translateY(-4px); box-shadow: 0 8px 16px rgba(0,0,0,0.08); }
 .card-img, .ph { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #eaf7d7; }
 .ph { display: grid; place-items: center; font-size: 3rem; }
+.img-fig { margin: 0; display: flex; flex-direction: column; }
+.img-credit { font-size: 0.75rem; color: var(--muted); background: #fafafa; padding: 0.5rem 0.75rem; line-height: 1.4; margin: 0; text-align: center; border-top: 1px solid var(--line); }
 .card-body { padding: 1.25rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
 .card-body h3 { font-size: 1.2rem; margin: 0 0 .25rem; letter-spacing: 0.2px; }
 .sci { font-style: italic; color: var(--muted); margin: 0 0 .5rem; font-size: .95rem; }
@@ -114,6 +116,10 @@ dialog[open] { animation: rise .25s ease; }
 .info dd { margin: 0 0 .5rem; font-size: 1.02rem; }
 .info dd:last-child { margin-bottom: 0; }
 
+/* Paginação Mobile */
+.pagination { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; padding: 1.25rem 0; margin-top: 1rem; }
+.pagination-info { text-align: center; font-size: 0.9rem; color: var(--muted); font-weight: 700; }
+
 @keyframes pop { from { opacity: 0; transform: translateY(8px); } }
 @keyframes rise { from { transform: translateY(40px); opacity: 0; } }
 @keyframes shimmer { to { background-position: -200% 0; } }
@@ -123,6 +129,7 @@ dialog[open] { animation: rise .25s ease; }
 @media (min-width: 768px) {
   .nav { display: flex; }
   .grid { grid-template-columns: repeat(3, 1fr); }
+  .md\:hidden { display: none; }
   dialog { margin: auto; border-radius: 24px; }
   .hospitals { grid-template-columns: repeat(2, 1fr); }
 }
